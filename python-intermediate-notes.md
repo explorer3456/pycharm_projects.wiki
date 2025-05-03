@@ -14,5 +14,11 @@ def func(*my_arg):
    print(my_arg[0], my_arg[1])
 ```
 **function unlimited argument with keyword**
->
-`dasdasd`
+> we want to input unlimited argument with key word
+```
+def func_kw(**kw):
+  kw.get("key")
+  kw["second_key"]
+
+func(key=2, second_key=3);
+```
